@@ -6,11 +6,11 @@ SigmaVPN is a light-weight VPN solution aimed at providing easy-to-configure and
 
 Documentation:
 
-- Introduction: An introduction to SigmaVPN, and some basic concepts.
-- Compatibility: Supported operating systems and compatibility information.
-- Building: Instructions on building the latest bleeding-edge SigmaVPN from source.
-- Configuration: Details about the configuration format and supported options.
-- SecureTunnelHowto: A guide on creating a secure nacltai tunnel over UDP.
+- [Introduction](https://github.com/neilalexander/sigmavpn/wiki/Introduction): An introduction to SigmaVPN, and some basic concepts.
+- [Compatibility](https://github.com/neilalexander/sigmavpn/wiki/Compatibility): Supported operating systems and compatibility information.
+- [Building](https://github.com/neilalexander/sigmavpn/wiki/Building): Instructions on building the latest bleeding-edge SigmaVPN from source.
+- [Configuration](https://github.com/neilalexander/sigmavpn/wiki/Configuration): Details about the configuration format and supported options.
+- [SecureTunnelHowto](https://github.com/neilalexander/sigmavpn/wiki/Configuring-a-secure-tunnel): A guide on creating a secure nacltai tunnel over UDP.
 
 See also:
 
