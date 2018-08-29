@@ -8,7 +8,7 @@ The build script requires the following:
 
 Clone the git repository from Google Code
 
-    git clone https://code.google.com/p/sigmavpn/
+    git clone https://github.com/neilalexander/sigmavpn.git
     cd sigmavpn
 
 Use make to build the source:
